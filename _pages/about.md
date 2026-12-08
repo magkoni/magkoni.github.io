@@ -33,6 +33,6 @@ My academic experience includes an international research internship at the Euro
 I am also a co-author of a peer-reviewed publication on Gamma-Ray Bursts, published in Astronomy & Astrophysics (2026):
 [Read the paper->][https://doi.org/10.48550/arXiv.2607.13242]
 
-I am currently developing my research interests through my MSc studies. I am a member of our department's High Energy Astrophysics group, MaPet Group, lead by Assistant Professor Maria Petropoulou.
+I am currently developing my research interests through my MSc studies. I am a member of our department's High Energy Astrophysics group, [MaPet Group][https://mpetropoulou-astro.com/mapet-group/], lead by [Assistant Professor Maria Petropoulou][https://mpetropoulou-astro.com/].
 
 This website serves as a space to share my research, publications, academic activities, and updates.
