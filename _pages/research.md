@@ -28,26 +28,21 @@ This project resulted in the publication:
 
 **Supervisor:** Dr. Maria Petropoulou
 
-### Astrophysics Research Internship — LEAPS Programme
+### Astrophysics Research Internship — Leiden/ESA Astrophysics Program for Summer Students (LEAPS)
 
-**European Space Agency (ESA), ESTEC**  
+**European Space Agency (ESA), European Space Research and Technology Centre (ESTEC)**  
 *June 2025 – August 2025*
 
-During my internship, I analyzed infrared observations obtained with
-the Very Large Telescope (VLT), aiming to constrain energy dissipation
-processes in a magnetar.
+As part of the Leiden/ESA Astrophysics Program for Summer Students (LEAPS), I analyzed infrared observations of a magnetar obtained with the Very Large Telescope (VLT), aiming to constrain the energy dissipation processes responsible for its emission.
 
-**Supervisors:** Dr. Ashley Chrimes, Dr. Sascha Zeegers,
-Dr. Alice Borghese
+**Supervisors:** Dr. Ashley Chrimes, Dr. Sascha Zeegers, and Dr. Alice Borghese
+
 
 ### Bachelor's Thesis — Are There π⁰ Bumps in Gamma-Ray Burst Spectra?
 
 *February 2025 – April 2026*
 
-This project investigated theoretically whether neutral pion (π⁰)
-decay during the prompt emission phase of Gamma-Ray Bursts can produce
-observable spectral features, potentially leaving a distinctive
-signature in their high-energy spectra.
+This project investigated theoretically whether photopion production in Gamma-Ray Burst (GRB) environments, and specifically the decay of neutral pions (π⁰) during the prompt emission phase, could lead to observable spectral features (“bumps”), potentially leaving a distinctive signature in their high-energy spectra.
 
 **Supervisor:** Dr. Maria Petropoulou
 
