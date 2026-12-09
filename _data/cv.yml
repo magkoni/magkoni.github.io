@@ -46,9 +46,9 @@ cv:
         end_date: "2026-11"
         summary: Time-resolved leptonic modeling of the prompt emission of GRB 211211A.
         highlights:
-          - Assisted with the analysis and interpretation of spectral modeling results.
-          - Prepared several figures included in the published work.
-          - Contributed to manuscript writing across multiple sections.
+          - "Assisted with the analysis and interpretation of spectral modeling results."
+          - "Prepared several figures included in the published work."
+          - "Contributed to manuscript writing across multiple sections."
           - "Supervisor: Prof. Maria Petropoulou."
           
       - company: European Space Agency (ESA) — ESTEC
@@ -58,8 +58,8 @@ cv:
         end_date: "2025-08"
         summary: Leiden/ESA Astrophysics Program for Summer Students (LEAPS).
         highlights:
-          - Analyzed infrared observations of a magnetar obtained with the Very Large Telescope (VLT).
-          - Investigated constraints on the energy dissipation processes responsible for its emission.
+          - "Analyzed infrared observations of a magnetar obtained with the Very Large Telescope (VLT)."
+          - "Investigated constraints on the energy dissipation processes responsible for its emission."
           - "Supervisors: Dr. Ashley Chrimes, Dr. Sascha Zeegers, and Dr. Alice Borghese."
 
       - company: National and Kapodistrian University of Athens
@@ -70,7 +70,7 @@ cv:
         summary: "Are there π⁰ bumps in the spectra of Gamma-Ray Bursts?"
         highlights:
           - Investigated theoretically whether neutral pion decay during GRB prompt emission can produce observable spectral features.
-          - Supervisor: Prof. Maria Petropoulou.
+          - "Supervisor: Prof. Maria Petropoulou."
 
     Publications:
       - title: "Time-resolved leptonic modeling of the prompt emission of GRB 211211A"
