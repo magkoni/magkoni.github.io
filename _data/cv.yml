@@ -1,10 +1,8 @@
 cv:
   name: Maria Gkoni
-  label: MSc Student in Astrophysics
+  headline: MSc Student in Astrophysics
   email: magkoni@phys.uoa.gr
   location: Athens, Greece
-  image: ""
-  summary: MSc student in Astrophysics interested in high-energy astrophysics.
 
   social_networks:
     - network: GitHub
@@ -13,11 +11,14 @@ cv:
       username: Maria Gkoni
 
   sections:
+    Profile:
+    - MSc Student in Astrophysics interested in high-energy astrophysics.
+    
     Education:
       - institution: National and Kapodistrian University of Athens
         location: Athens, Greece
         area: Astrophysics
-        studyType: MSc
+        degree: MSc
         start_date: 2026
         end_date: 2028
         #score: ""
@@ -29,24 +30,15 @@ cv:
       - institution: National and Kapodistrian University of Athens
         location: Athens, Greece
         area: Physics, with a specialization in Astrophysics
-        studyType: BSc
+        degree: BSc
         start_date: 2021
         end_date: 2025
         highlights:
-          - Bachelor's thesis: "Are there π⁰ bumps in the spectra of Gamma-Ray Bursts?"
+          - "Bachelor's thesis: Are there π⁰ bumps in the spectra of Gamma-Ray Bursts?"
+          - "Supervisor: Prof. Maria Petropoulou."
 
     Research Experience:
-      - company: European Space Agency (ESA) — ESTEC
-        position: Astrophysics Research Intern
-        location: Noordwijk, Netherlands
-        start_date: "2025-06"
-        end_date: "2025-08"
-        summary: Leiden/ESA Astrophysics Program for Summer Students (LEAPS).
-        highlights:
-          - Analyzed infrared observations of a magnetar obtained with the Very Large Telescope (VLT).
-          - Investigated constraints on the energy dissipation processes responsible for its emission.
-          - Supervisors: Dr. Ashley Chrimes, Dr. Sascha Zeegers, and Dr. Alice Borghese.
-
+    
       - company: National and Kapodistrian University of Athens / MaPet Group
         position: Research Project — Gamma-Ray Astrophysics
         location: Athens, Greece
@@ -57,7 +49,18 @@ cv:
           - Assisted with the analysis and interpretation of spectral modeling results.
           - Prepared several figures included in the published work.
           - Contributed to manuscript writing across multiple sections.
-          - Supervisor: Prof. Maria Petropoulou.
+          - "Supervisor: Prof. Maria Petropoulou."
+          
+      - company: European Space Agency (ESA) — ESTEC
+        position: Astrophysics Research Intern
+        location: Noordwijk, Netherlands
+        start_date: "2025-06"
+        end_date: "2025-08"
+        summary: Leiden/ESA Astrophysics Program for Summer Students (LEAPS).
+        highlights:
+          - Analyzed infrared observations of a magnetar obtained with the Very Large Telescope (VLT).
+          - Investigated constraints on the energy dissipation processes responsible for its emission.
+          - "Supervisors: Dr. Ashley Chrimes, Dr. Sascha Zeegers, and Dr. Alice Borghese."
 
       - company: National and Kapodistrian University of Athens
         position: Bachelor's Thesis Research
@@ -78,8 +81,8 @@ cv:
           - Stamatios I. Stathopoulos
           - Georgios Vasilopoulos
           - Apostolos Mastichiadis
-        publisher: Astronomy & Astrophysics
-        releaseDate: "2026"
+        journal: Astronomy & Astrophysics
+        date: "2026"
         url: https://arxiv.org/abs/2607.13242
         summary: "Accepted for publication in Astronomy & Astrophysics. DOI: 10.48550/arXiv.2607.13242."
 
@@ -104,34 +107,21 @@ cv:
           - Support students in developing problem-solving and analytical skills.
 
     Skills:
-      - name: Programming
-        icon: fa-solid fa-code
-        keywords:
-          - Python
+      - label: Programming
+        #icon: fa-solid fa-code
+        details: Python
 
-      - name: Scientific Computing and Data Analysis
-        icon: fa-solid fa-laptop-code
-        keywords:
-          - NumPy
-          - SciPy
-          - Matplotlib
-          - Astropy
-          - Pandas
-          - emcee
+      - label: Scientific Computing and Data Analysis
+        #icon: fa-solid fa-laptop-code
+        details: NumPy, SciPy, Matplotlib, Astropy, Pandas, emcee
 
-      - name: Astrophysical Modeling
-        icon: fa-solid fa-atom
-        keywords:
-          - LeHaMoC
-          - Time-resolved leptonic modeling
-          - Spectral modeling
+      - label: Astrophysical Modeling
+        #icon: fa-solid fa-atom
+        details: LeHaMoC, Time-resolved leptonic modeling, Spectral modeling
 
-      - name: Research Tools and Environments
-        icon: fa-solid fa-computer
-        keywords:
-          - Linux
-          - Git / Github
-          - LaTeX
+      - label: Research Tools and Environments
+        #icon: fa-solid fa-computer
+        details: Linux, Git / Github, LaTeX
 
     # Volunteer:
     #   - company: People's Climate March
@@ -145,17 +135,16 @@ cv:
     #       - "Men of the year 2014 by Time magazine"
 
     Scholarships and Awards:
-      - title: "Syn-Enosis for Education MSc Scholarship"
+      - name: "Syn-Enosis for Education MSc Scholarship"
         date: "2026-07"
-        awarder: Union of Greek Shipowners
-        summary: Competitive scholarship awarded to support full-time MSc studies.
+        summary: Competitive scholarship awarded by the Union of Greek Shipowners to support full-time MSc studies.
 
     Languages:
-      - name: Greek
-        summary: Native
+      - label: Greek
+        details: Native
 
-      - name: English
-        summary: "C2 (Proficient)"
+      - label: English
+        details: C2 (Proficient)
 
     # Interests:
     #   - name: Physics
@@ -187,5 +176,5 @@ cv:
     #     start_date: 2018-01-01
     #     end_date: 2018-01-01
 
-    References:
-      -  Available upon request
+    # References:
+    #   -  Available upon request
