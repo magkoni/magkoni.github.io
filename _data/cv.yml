@@ -1,6 +1,7 @@
 cv:
   name: Maria Gkoni
-  headline: MSc Student in Astrophysics
+  label: MSc Student in Astrophysics
+  summary: MSc Student in Astrophysics interested in high-energy astrophysics.
   email: magkoni@phys.uoa.gr
   location: Athens, Greece
 
@@ -10,10 +11,7 @@ cv:
     - network: LinkedIn
       username: Maria Gkoni
 
-  sections:
-    Profile:
-    - MSc Student in Astrophysics interested in high-energy astrophysics.
-    
+  sections:  
     Education:
       - institution: National and Kapodistrian University of Athens
         location: Athens, Greece
@@ -37,7 +35,7 @@ cv:
           - "Bachelor's thesis: Are there π⁰ bumps in the spectra of Gamma-Ray Bursts?"
           - "Supervisor: Prof. Maria Petropoulou."
 
-    Research Experience:
+    Experience:
       - company: National and Kapodistrian University of Athens / MaPet Group
         position: Research Project — Gamma-Ray Astrophysics
         location: Athens, Greece
@@ -70,22 +68,7 @@ cv:
         highlights:
           - Investigated theoretically whether neutral pion decay during GRB prompt emission can produce observable spectral features.
           - "Supervisor: Prof. Maria Petropoulou."
-
-    Publications:
-      - title: "Time-resolved leptonic modeling of the prompt emission of GRB 211211A"
-        authors:
-          - Maria Petropoulou
-          - Maria Gkoni
-          - Konstantinos Xyloportas
-          - Stamatios I. Stathopoulos
-          - Georgios Vasilopoulos
-          - Apostolos Mastichiadis
-        journal: Astronomy & Astrophysics
-        date: "2026"
-        url: https://arxiv.org/abs/2607.13242
-        summary: "Accepted for publication in Astronomy & Astrophysics. DOI: 10.48550/arXiv.2607.13242."
-
-    Other Experience:
+          
       - company: Astronio.gr
         position: Science Writer
         location: Greece
@@ -104,23 +87,37 @@ cv:
         highlights:
           - Explain complex physical concepts and adapt teaching approaches to students' academic levels.
           - Support students in developing problem-solving and analytical skills.
-
+          
+    Publications:
+      - title: "Time-resolved leptonic modeling of the prompt emission of GRB 211211A"
+        authors:
+          - Maria Petropoulou
+          - Maria Gkoni
+          - Konstantinos Xyloportas
+          - Stamatios I. Stathopoulos
+          - Georgios Vasilopoulos
+          - Apostolos Mastichiadis
+        journal: Astronomy & Astrophysics
+        date: "2026"
+        url: https://arxiv.org/abs/2607.13242
+        summary: "Accepted for publication in Astronomy & Astrophysics. DOI: 10.48550/arXiv.2607.13242."
+        
     Skills:
-      - label: Programming
+      - name: Programming
         #icon: fa-solid fa-code
-        details: Python
+        keywords: Python
 
-      - label: Scientific Computing and Data Analysis
+      - name: Scientific Computing and Data Analysis
         #icon: fa-solid fa-laptop-code
-        details: NumPy, SciPy, Matplotlib, Astropy, Pandas, emcee
+        keywords: NumPy, SciPy, Matplotlib, Astropy, Pandas, emcee
 
-      - label: Astrophysical Modeling
+      - name: Astrophysical Modeling
         #icon: fa-solid fa-atom
-        details: LeHaMoC, Time-resolved leptonic modeling, Spectral modeling
+        keywords: LeHaMoC, Time-resolved leptonic modeling, Spectral modeling
 
-      - label: Research Tools and Environments
+      - name: Research Tools and Environments
         #icon: fa-solid fa-computer
-        details: Linux, Git / Github, LaTeX
+        keywords: Linux, Git / Github, LaTeX
 
     # Volunteer:
     #   - company: People's Climate March
@@ -134,16 +131,16 @@ cv:
     #       - "Men of the year 2014 by Time magazine"
 
     Scholarships and Awards:
-      - name: "Syn-Enosis for Education MSc Scholarship"
+      - title: "Syn-Enosis for Education MSc Scholarship"
         date: "2026-07"
         summary: Competitive scholarship awarded by the Union of Greek Shipowners to support full-time MSc studies.
 
     Languages:
-      - label: Greek
-        details: Native
+      - name: Greek
+        summary: Native
 
-      - label: English
-        details: C2 (Proficient)
+      - name: English
+        summary: C2 (Proficient)
 
     # Interests:
     #   - name: Physics
