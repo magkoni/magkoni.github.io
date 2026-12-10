@@ -31,7 +31,7 @@ I am a first-year MSc student in Physics with a specialization in Astrophysics a
 My academic experience includes an international research internship at the European Space Agency (ESA).
 
 I am also a co-author of a peer-reviewed publication on Gamma-Ray Bursts, published in Astronomy & Astrophysics (2026):
-[Read the paper->](https://doi.org/10.48550/arXiv.2607.13242)
+Click [here](https://doi.org/10.48550/arXiv.2607.13242) to read the paper.
 
 I am currently developing my research interests through my MSc studies. I am a member of our department's High Energy Astrophysics group, [MaPet Group](https://mpetropoulou-astro.com/mapet-group/), lead by [Assistant Professor Maria Petropoulou](https://mpetropoulou-astro.com/).
 
