@@ -26,13 +26,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a first-year MSc student in Physics with a specialization in Astrophysics at the National and Kapodistrian University of Athens, interested in High Energy Astrophysics.
+I am a first-year MSc student in Physics, specializing in Astrophysics, at the National and Kapodistrian University of Athens. My primary academic interests lie in High Energy Astrophysics, particularly the study of energetic astrophysical phenomena.
 
-My academic experience includes an international research internship at the European Space Agency (ESA).
+My academic experience includes an international research internship at the European Space Agency (ESA), which provided valuable exposure to the research environment and activities of an international scientific organisation.
 
-I am also a co-author of a peer-reviewed publication on Gamma-Ray Bursts, published in Astronomy & Astrophysics (2026):
-Click [here](https://doi.org/10.48550/arXiv.2607.13242) to read the paper.
+I am also a co-author of a peer-reviewed publication on Gamma-Ray Bursts, published in Astronomy & Astrophysics (2026). You can read the paper [here](https://doi.org/10.48550/arXiv.2607.13242).
 
-I am currently developing my research interests through my MSc studies. I am a member of our department's High Energy Astrophysics group, [MaPet Group](https://mpetropoulou-astro.com/mapet-group/), lead by [Assistant Professor Maria Petropoulou](https://mpetropoulou-astro.com/).
+Currently, I am developing my research interests through my MSc studies as a member of the High Energy Astrophysics group [(MaPet Group)](https://mpetropoulou-astro.com/mapet-group/) at the University of Athens, lead by [Assistant Professor Maria Petropoulou](https://mpetropoulou-astro.com/).
 
-This website serves as a space to share my research, publications, academic activities, and updates.
+Through this website, I aim to share my research interests, scientific contributions, publications and academic activities.
